@@ -1,7 +1,7 @@
 SUMMARY = "Scribus: Open source desktop publishing"
 HOMEPAGE = "https://www.scribus.net/"
 SECTION = "graphics"
-LICENSE = "GPL-2.0-or-later & LGPL-2.0-or-later & BSD-3-Clause & MIT"
+LICENSE = "BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.0-or-later AND MIT"
 LIC_FILES_CHKSUM = "file://COPYING;md5=8624a5a8d9594ce303aa8ece9bc8af28"
 
 SRC_URI = " \
@@ -10,8 +10,6 @@ SRC_URI = " \
     file://0002-qt6-cast-unit-for-the-unicode.patch \
 "
 SRCREV = "7e6ec5f5e3c8361582fe64b0919d851c407aab58"
-
-S = "${WORKDIR}/git"
 
 inherit qt6-cmake office_cmake 
 inherit pkgconfig python3native 

@@ -14,8 +14,6 @@ SRCREV = "2f428361ac9914e9639f7dbc9cff285d7e1f6b2a"
 
 PV = "3.1.0"
 
-S = "${WORKDIR}/git"
-
 PACKAGECONFIG ?= ""
 PACKAGECONFIG[docs] = "--enable-docs, , doxygen-native graphviz-native python3-sphinx-native"
 PACKAGECONFIG[use_openmp] = "--enable-openmp, , openmp"

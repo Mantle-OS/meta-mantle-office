@@ -1,5 +1,5 @@
 SUMMARY = "Library providing the RDF API and triple stores"
-LICENSE = "GPL-2.0-only | LGPL-2.0-only"
+LICENSE = "GPL-2.0-only OR LGPL-2.0-only"
 SECTION = "text"
 LIC_FILES_CHKSUM = " \
     file://COPYING;md5=751419260aa954499f7abaabaa882bbe \

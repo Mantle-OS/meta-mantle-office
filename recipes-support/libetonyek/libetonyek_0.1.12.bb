@@ -9,7 +9,6 @@ SRC_URI = " \
     file://0001-upgrade-call-to-mdd-3-0.patch \
 "
 SRCREV = "06467aeb7b4a7082d524d3433c166e12278a3104"
-S = "${WORKDIR}/git"
 inherit autotools pkgconfig
 
 PACKAGECONFIG ?= " docs langtag"

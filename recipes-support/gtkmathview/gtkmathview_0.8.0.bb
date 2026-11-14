@@ -1,6 +1,6 @@
 HOMEPAGE = "http://helm.cs.unibo.it/mml-widget/"
 DEPENDS = "t1lib gtk+ popt libxslt-native libxml2"
-SECTION="text"
+SECTION = "text"
 LICENSE = "LGPL-3.0-only"
 LIC_FILES_CHKSUM = "file://COPYING;md5=6a6a8e020838b23406c81b19c1d46df6"
 
@@ -16,7 +16,6 @@ SRC_URI = " \
     file://0001-Fix-formatting-for-modern-c-11-compilers.patch \
 "
 SRCREV = "0bc2cfa0a47aed2c8a63abd989cb8da4dcceb2ec"
-S = "${WORKDIR}/git"
 
 inherit features_check autotools pkgconfig
 

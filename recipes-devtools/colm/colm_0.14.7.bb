@@ -12,8 +12,6 @@ PV = "0.14.7"
 SRC_URI = "git://github.com/adrian-thurston/colm.git;branch=master;protocol=https"
 SRCREV = "e88bda068d4a25f2afa7f48821e0f539405c8c6a"
 
-S = "${WORKDIR}/git"
-
 inherit autotools-brokensep pkgconfig
 
 DEPENDS += " \

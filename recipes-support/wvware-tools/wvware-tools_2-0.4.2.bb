@@ -12,7 +12,7 @@ SRC_URI = " \
 "
 
 SRC_URI[sha256sum] = "9f2b6d3910cb0e29c9ff432f935a594ceec0101bca46ba2fc251aff251ee38dc"
-S="${WORKDIR}/wv2-0.4.2"
+S = "${UNPACKDIR}/wv2-0.4.2"
 
 inherit office_cmake
 PACKAGECONFIG ?= "zlib"

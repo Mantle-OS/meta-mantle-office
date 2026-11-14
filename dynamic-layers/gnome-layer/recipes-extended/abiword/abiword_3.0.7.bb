@@ -13,7 +13,6 @@ DEPENDS  = ""
 SRC_URI = "git://gitlab.gnome.org/World/AbiWord.git;branch=ABI-3-0-0-STABLE;protocol=https"
 
 SRCREV = "3114dd2d8b0e96323000af09e86eaf39caa3040f"
-S = "${WORKDIR}/git"
 
 PV = "3.0.7"
 

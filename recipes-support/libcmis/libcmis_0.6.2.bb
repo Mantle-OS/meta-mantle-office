@@ -1,7 +1,7 @@
 SUMMARY = "C++ client library for the CMIS interface"
 HOMEPAGE = "https://github.com/tdf/libcmis"
 SECTION = "text"
-LICENSE = "MPL-1.1 & GPL-2.0-only & LGPL-2.1-only"
+LICENSE = "GPL-2.0-only AND LGPL-2.1-only AND MPL-1.1"
 LIC_FILES_CHKSUM = " \
     file://COPYING.MPL;md5=0117647fecb9a932c25a7bbfc0333c37 \
     file://COPYING.LGPL;md5=4fbd65380cdd255951079008b364516c \
@@ -13,8 +13,7 @@ SRC_URI = " \
     git://github.com/tdf/libcmis.git;protocol=https;branch=master \
     file://0001-Avoid-cross-compile-unsafe-paths.patch \
 "
-PV="0.6.2"
-S="${WORKDIR}/git"
+PV = "0.6.2"
 
 inherit autotools pkgconfig
 

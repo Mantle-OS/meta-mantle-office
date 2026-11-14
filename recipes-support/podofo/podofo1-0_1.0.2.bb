@@ -2,7 +2,7 @@ SUMMARY = "A C++ PDF manipulation library"
 HOMEPAGE = "https://github.com/podofo/podofo"
 SECTION = "text"
 # FIXME
-LICENSE = "GPLv2"
+LICENSE = "GPL-2.0-only"
 LIC_FILES_CHKSUM = "file://COPYING;md5=db979804f025cf55aabec7129cb671ed"
 
 inherit office_cmake
@@ -23,8 +23,6 @@ SRC_URI = " \
 "
 SRCREV = "7df0491e50f62377f0e4874012efd0110b513a21"
 PV = "1.0.2"
-S = "${WORKDIR}/git"
-
 
 PACKAGECONFIG += " shared tools "
 PACKAGECONFIG[shared] = "-DPODOFO_BUILD_STATIC=FALSE, -DPODOFO_BUILD_STATIC=TRUE, "

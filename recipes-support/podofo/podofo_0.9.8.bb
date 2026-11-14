@@ -30,6 +30,4 @@ SRC_URI = " \
 SRCREV = "6667ddb434ef4271fab469d6b6e9623d1c12a0bf"
 PV = "0.9.8"
 
-S = "${WORKDIR}/git"
-
 EXTRA_OECMAKE:append = " -DPODOFO_BUILD_SHARED=TRUE"

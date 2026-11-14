@@ -8,7 +8,6 @@ inherit office_cmake pkgconfig
 
 SRC_URI = "git://github.com/aous72/OpenJPH.git;protocol=https;branch=master"
 SRCREV = "d10f2ca97448dffae2a8f95c07cf90ca3783cad0"
-S = "${WORKDIR}/git"
 
 PACKAGECONFIG[shared]        = "-DBUILD_SHARED_LIBS=ON,-DBUILD_SHARED_LIBS=OFF"
 PACKAGECONFIG[tiff]          = "-DOJPH_ENABLE_TIFF_SUPPORT=ON,-DOJPH_ENABLE_TIFF_SUPPORT=OFF,tiff"

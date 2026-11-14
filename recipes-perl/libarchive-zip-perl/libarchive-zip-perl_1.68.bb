@@ -1,7 +1,7 @@
 ## TODO move this over to recipes-devtools/perl
 DESCRIPTION = "perl interface to ZIP archive files"
 SECTION = "libs"
-LICENSE = "Artistic-1.0 | GPL-1.0-or-later"
+LICENSE = "Artistic-1.0 OR GPL-1.0-or-later"
 LIC_FILES_CHKSUM = "file://README.md;md5=d0b8e31dbb1fb53f203b23a64d26122b"
 
 PV = "1.68"

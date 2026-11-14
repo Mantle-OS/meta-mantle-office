@@ -2,7 +2,7 @@ SUMMARY = "A Type1 Font Rastering Library"
 SECTION = "text"
 DEPENDS = "virtual/libx11 libxaw"
 
-LICENSE = "LGPL-2.0-only & GPL-2.0-only"
+LICENSE = "GPL-2.0-only AND LGPL-2.0-only"
 LIC_FILES_CHKSUM = " \
     file://LICENSE;md5=8ca43cbc842c2336e835926c2166c28b \
     file://LGPL;md5=6e29c688d912da12b66b73e32b03d812 \

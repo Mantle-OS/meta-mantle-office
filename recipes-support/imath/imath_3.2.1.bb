@@ -9,8 +9,6 @@ inherit office_cmake pkgconfig python3native
 SRC_URI = "git://github.com/AcademySoftwareFoundation/Imath.git;protocol=https;branch=RB-3.2"
 SRCREV = "fbcfb9833fe78277299080e8700fcf749a468bb0"
 
-S = "${WORKDIR}/git"
-
 DEPENDS:append = " \
     clang-native \
 "

@@ -1,6 +1,6 @@
 SUMMARY = "A Mixed Integer Linear Programming (MILP) solver"
 HOMEPAGE = "http://lpsolve.sourceforge.net/5.5/"
-SECTION="text"
+SECTION = "text"
 LICENSE = "LGPL-2.1-only"
 LIC_FILES_CHKSUM = "file://README.txt;start_line=6;end_line=7;md5=bc6cdbcd98faaddcdde660c085611e7c"
 
@@ -13,8 +13,6 @@ SRC_URI = " \
 "
 
 SRCREV = "305e32cbfae961d580336258caeaeaa7c5538b91"
-
-S = "${WORKDIR}/git"
 
 do_configure() {
     install -m 0644 ${WORKDIR}/Makefile_lpsolve55 ${S}/lpsolve55/Makefile

@@ -12,7 +12,6 @@ SRC_URI = "\
 SRCREV = "0559d8f0b3e4450b72e8ced99766c32dfc8c9291"
 
 PV = "7.0.4"
-S = "${WORKDIR}/git"
 
 inherit autotools-brokensep pkgconfig
 AUTORECONF = "1"

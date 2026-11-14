@@ -6,7 +6,6 @@ SECTION = "libs"
 
 SRC_URI = "git://github.com/AcademySoftwareFoundation/openexr.git;protocol=https;branch=RB-3.4"
 SRCREV = "20a65852895894434bea88613f6d29ac8e88bd6e"
-S = "${WORKDIR}/git"
 
 inherit office_cmake python3native pkgconfig
 
